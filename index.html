@@ -109,6 +109,19 @@ mark sup{font:600 11.5px "Source Sans 3",system-ui,sans-serif;color:var(--mute);
 .contact div{padding:14px 0;border-bottom:1px solid var(--rule)}
 .contact .lab{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 4px}
 .contact p{margin:0;overflow-wrap:anywhere}
+.reach{margin:0 0 26px;padding-left:22px}
+.reach li{margin:4px 0}
+.cform{display:grid;gap:6px;max-width:640px;margin-bottom:10px}
+.cform label{font:600 16px "Source Sans 3",system-ui,sans-serif;color:var(--navy);margin-top:10px}
+.cform label span{font-weight:400;color:var(--mute)}
+.cform input,.cform textarea{font:16px/1.5 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #c9d1dc;border-radius:3px;padding:10px 12px;width:100%}
+.cform input{max-width:420px;min-height:44px}
+.cform textarea{resize:vertical;min-height:160px}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--link);outline-offset:1px;border-color:var(--link)}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.send{margin-top:18px;font:600 16px "Source Sans 3",system-ui,sans-serif;min-height:48px;border:0;border-radius:3px;background:#0b2545;color:#fff;cursor:pointer}
+.send:hover{background:#13315c}
+.sent{background:#e1efe6;border:1px solid #b9d8c4;border-radius:3px;padding:12px 16px;font:16px/1.5 "Source Sans 3",system-ui,sans-serif;text-align:left}
 .copy{font:500 15px "Source Sans 3",system-ui,sans-serif;min-height:40px;padding:0 14px;margin-top:10px;border:1px solid var(--link);color:var(--link);background:transparent;border-radius:3px;cursor:pointer}
 footer.page-foot{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);font:14px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--mute)}
 @media(max-width:900px){
@@ -294,9 +307,31 @@ Many people believe that social media <mark class="ai">make<sup>1</sup></mark> y
 <section class="view" data-view="contact">
 <h2 class="page">Contact</h2>
 <p class="sub">I welcome correspondence about research collaboration, AI and EFL writing, and teacher education.</p>
+<p>You can reach me by:</p>
+<ul class="reach">
+<li>Sending me an email: <a href="mailto:harunciftci@isparta.edu.tr">harunciftci@isparta.edu.tr</a>, or</li>
+<li>Filling out the contact form below.</li>
+</ul>
+<p class="sent" id="sentNote" hidden>Thank you. Your message has been sent, and I will reply as soon as I can.</p>
+<form class="cform" id="cform" action="https://formsubmit.co/harunciftci@isparta.edu.tr" method="POST">
+<input type="hidden" name="_subject" value="New message from harunciftci.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://harunciftci.com/?sent=1#contact">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="cf-name">Name <span>(required)</span></label>
+<input id="cf-name" name="name" type="text" autocomplete="name" required>
+<label for="cf-email">Email <span>(required)</span></label>
+<input id="cf-email" name="email" type="email" autocomplete="email" required>
+<label for="cf-site">Website</label>
+<input id="cf-site" name="website" type="url" placeholder="https://" autocomplete="url">
+<label for="cf-msg">Comment <span>(required)</span></label>
+<textarea id="cf-msg" name="message" rows="8" required></textarea>
+<button type="submit" class="send">Submit</button>
+</form>
+<h3 class="sec">Other details</h3>
 <div class="contact">
-<div><p class="lab">Email</p><p><a href="mailto:harunciftci@isparta.edu.tr">harunciftci@isparta.edu.tr</a></p><button class="copy" type="button" id="copyMail">Copy address</button></div>
 <div><p class="lab">Address</p><p>School of Foreign Languages<br>Isparta University of Applied Sciences<br>Isparta, Türkiye</p></div>
+<div><p class="lab">Email</p><p><a href="mailto:harunciftci@isparta.edu.tr">harunciftci@isparta.edu.tr</a></p><button class="copy" type="button" id="copyMail">Copy address</button></div>
 <div><p class="lab">Google Scholar</p><p><a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Profile and citations</a></p></div>
 <div><p class="lab">ORCID</p><p><a href="https://orcid.org/0000-0003-1444-641X">0000-0003-1444-641X</a></p></div>
 </div>
@@ -357,6 +392,7 @@ const show=()=>{
 };
 window.addEventListener("hashchange",show);
 show();
+if(new URLSearchParams(location.search).get("sent")==="1"){const n=document.getElementById("sentNote");if(n)n.hidden=false;}
 const cm=document.getElementById("copyMail");
 cm.addEventListener("click",async()=>{
   try{await navigator.clipboard.writeText("harunciftci@isparta.edu.tr");cm.textContent="Copied";}
