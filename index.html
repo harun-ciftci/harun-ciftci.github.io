@@ -313,11 +313,12 @@ Many people believe that social media <mark class="ai">make<sup>1</sup></mark> y
 <li>Filling out the contact form below.</li>
 </ul>
 <p class="sent" id="sentNote" hidden>Thank you. Your message has been sent, and I will reply as soon as I can.</p>
-<form class="cform" id="cform" action="https://formsubmit.co/harunciftci@isparta.edu.tr" method="POST">
-<input type="hidden" name="_subject" value="New message from harunciftci.com">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://harunciftci.com/?sent=1#contact">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="0424b412-d954-42a3-8367-9e4d1b82bab9">
+<input type="hidden" name="subject" value="New message from harunciftci.com">
+<input type="hidden" name="from_name" value="harunciftci.com">
+<input type="hidden" name="redirect" value="https://harunciftci.com/?sent=1#contact">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label for="cf-name">Name <span>(required)</span></label>
 <input id="cf-name" name="name" type="text" autocomplete="name" required>
 <label for="cf-email">Email <span>(required)</span></label>
@@ -326,6 +327,7 @@ Many people believe that social media <mark class="ai">make<sup>1</sup></mark> y
 <input id="cf-site" name="website" type="url" placeholder="https://" autocomplete="url">
 <label for="cf-msg">Comment <span>(required)</span></label>
 <textarea id="cf-msg" name="message" rows="8" required></textarea>
+<div class="h-captcha" data-captcha="true"></div>
 <button type="submit" class="send">Submit</button>
 </form>
 <h3 class="sec">Other details</h3>
@@ -401,5 +403,6 @@ cm.addEventListener("click",async()=>{
 });
 }
 </script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
