@@ -5,137 +5,149 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Harun Çiftci</title>
 <meta name="description" content="Dr. Harun Çiftci, Lecturer in English Language Teaching at Isparta University of Applied Sciences. Research on AI-mediated feedback, EFL writing development, and critical AI literacy.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d2bd8'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='600' fill='white' text-anchor='middle'%3EHÇ%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b2545'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='29' font-weight='600' fill='white' text-anchor='middle'%3EHÇ%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="Dr. Harun Çiftci">
 <meta property="og:description" content="Lecturer in English Language Teaching, Isparta University of Applied Sciences. Research on AI-mediated feedback and EFL writing.">
 <meta property="og:image" content="harun-ciftci.jpg">
 <meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE formal academic, quiet and exact
-   IDEA a journal issue: masthead, article pages, margin notes from reviewers
-   PICTURE a learner draft annotated by three feedback sources (AI, peer, teacher), the core of the research program
-   COLOUR white ground, ink, ultramarine masthead and rules, three soft annotation tints
-   TYPE Spectral for display and reading, Inter for navigation and labels
-   LAYOUT masthead band with nav; home: name across top, annotated draft full width, then about and news in two columns; stacks below 600px */
+/* VOICE formal, institutional, quiet
+   IDEA a university faculty profile page: fixed identity card at left, scholarly record at right
+   PICTURE the portrait and identity column; on Research, the annotated learner draft
+   COLOUR white ground, navy #0b2545 sidebar and headings, grey hairlines, one steel-blue link colour
+   TYPE Source Serif 4 for headings and reading, Source Sans 3 for navigation, labels and metadata
+   LAYOUT 300px navy sidebar fixed left, content column up to 820px; below 900px the sidebar becomes a top band with a wrapping nav */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0d0e18);
---ink:light-dark(#14110f,#e9e9f1);
---mute:light-dark(#585c68,#a6a9b8);
---blue:light-dark(#1d2bd8,#9aa2ff);
---mast:light-dark(#1d2bd8,#151a5c);
---rule:light-dark(#dcdde4,#2b2e42);
---panel:light-dark(#f4f5f9,#151726);
---ai:light-dark(#dfe2ff,#29306e);
---peer:light-dark(#fbe7c4,#4b3a17);
---tch:light-dark(#d5efe2,#173d2c)}
+--bg:light-dark(#ffffff,#0e131b);
+--ink:light-dark(#1b1f24,#e6e9ee);
+--mute:light-dark(#5a6270,#9ea6b3);
+--navy:light-dark(#0b2545,#c9d6ea);
+--side:#0b2545;
+--link:light-dark(#1d4e89,#8fb4e6);
+--rule:light-dark(#dfe3e8,#263040);
+--panel:light-dark(#f5f7fa,#151c27);
+--ai:light-dark(#e3e9f5,#22304a);
+--peer:light-dark(#f4ecd9,#3d3420);
+--tch:light-dark(#e1efe6,#1d3528)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Spectral,Georgia,serif;overflow-x:clip}
-a{color:var(--blue);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 img{max-width:100%}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.mast{background:var(--mast);color:#fff;padding-block:18px 0}
-.mast .wrap{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px}
-.brand{font:600 22px/1.2 Spectral,Georgia,serif;color:#fff;text-decoration:none}
-.brand span{display:block;font:400 13.5px/1.4 Inter,system-ui,sans-serif;color:#dfe2ff;margin-top:2px}
-nav{display:flex;flex-wrap:wrap;gap:0 2px;margin-top:10px}
-nav a{font:500 14.5px/1 Inter,system-ui,sans-serif;color:#fff;text-decoration:none;padding:14px 12px;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
-nav a:hover{border-bottom-color:#ffffff80}
-nav a[aria-current=page]{border-bottom-color:#fff}
-h1,h2,h3{font-weight:600;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
-h1{font-size:clamp(34px,5vw,50px)}
-h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:18px}
-h3{font-size:21px;line-height:1.25;margin-bottom:6px}
-p{margin:0 0 14px;max-width:68ch}
-.lede{font-size:clamp(18px,2vw,21px);color:var(--mute);max-width:60ch;margin-top:12px}
-.sans{font-family:Inter,system-ui,sans-serif}
-.label{font:600 13px/1.3 Inter,system-ui,sans-serif;color:var(--mute);margin:0 0 8px}
-.intro{display:grid;grid-template-columns:clamp(150px,17vw,200px) minmax(0,1fr);gap:clamp(20px,3.5vw,44px);align-items:center}
-.portrait{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--blue)}
-.intro .label{color:var(--blue);margin-bottom:10px}
+.sans{font-family:"Source Sans 3",system-ui,sans-serif}
+.shell{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+aside.side{background:var(--side);color:#dbe4f1;padding:44px 32px 32px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:26px;font-family:"Source Sans 3",system-ui,sans-serif}
+.portrait{display:block;width:148px;height:148px;border-radius:50%;object-fit:cover;border:3px solid #ffffff26}
+.who h1{font:600 27px/1.15 "Source Serif 4",Georgia,serif;color:#fff;margin:18px 0 6px;letter-spacing:-.01em}
+.who p{margin:0;font-size:15.5px;line-height:1.45;color:#c4d0e2}
+.contact-mini{border-top:1px solid #ffffff22;padding-top:20px;display:grid;gap:7px;font-size:15px}
+.contact-mini a{color:#fff;text-decoration:none}
+.contact-mini a:hover{text-decoration:underline}
+.contact-mini span{color:#c4d0e2;overflow-wrap:anywhere}
+nav.main{border-top:1px solid #ffffff22;padding-top:14px;display:flex;flex-direction:column}
+nav.main a{color:#dbe4f1;text-decoration:none;font-size:16px;font-weight:500;padding:9px 12px;margin:0 -12px;min-height:44px;display:flex;align-items:center;border-left:3px solid transparent}
+nav.main a:hover{background:#ffffff10;color:#fff}
+nav.main a[aria-current=page]{border-left-color:#fff;color:#fff;background:#ffffff14}
+.side-foot{margin-top:auto;font-size:13.5px;color:#9fb0c8}
+main{padding:56px clamp(20px,5vw,72px) 40px}
+.col{max-width:820px}
 .view{display:none}
 .view.on{display:block}
-/* annotated draft */
-.draft{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:0;margin-top:30px;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
-.sheet{padding:26px clamp(16px,3vw,40px) 26px 0;border-right:1px solid var(--rule);font-size:clamp(17px,1.8vw,20px);line-height:1.9}
-.sheet .label{margin-bottom:12px}
-mark{color:inherit;padding:2px 3px;border-radius:2px}
-mark.ai{background:var(--ai)}
-mark.peer{background:var(--peer)}
-mark.tch{background:var(--tch)}
-mark sup{font:600 11.5px Inter,system-ui,sans-serif;color:var(--mute);margin-left:2px}
-.notes{list-style:none;margin:0;padding:22px 0 22px clamp(16px,3vw,32px);display:grid;gap:14px;align-content:center}
-.notes li{padding:12px 14px;border-radius:4px;font:14.5px/1.5 Inter,system-ui,sans-serif}
-.notes b{display:block;font-weight:600;margin-bottom:3px}
-.n-ai{background:var(--ai)}
-.n-peer{background:var(--peer)}
-.n-tch{background:var(--tch)}
-.cap{font:13.5px/1.5 Inter,system-ui,sans-serif;color:var(--mute);margin-top:10px;max-width:none}
-/* columns */
-.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
-.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:8px}
-.themes div{border-top:1px solid var(--rule);padding-top:12px}
-.themes p{font-size:16px;margin:0}
+h2.page{font:600 clamp(32px,4vw,42px)/1.1 "Source Serif 4",Georgia,serif;color:var(--navy);margin:0 0 6px;letter-spacing:-.015em}
+.sub{font:400 18px/1.5 "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 34px;max-width:62ch}
+h3.sec{font:600 14px/1.3 "Source Sans 3",system-ui,sans-serif;color:var(--navy);letter-spacing:.01em;margin:40px 0 14px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+h4{font:600 19px/1.3 "Source Serif 4",Georgia,serif;color:var(--navy);margin:22px 0 6px}
+p{margin:0 0 14px;max-width:70ch}
+.lead{font-size:19px;line-height:1.6}
+.interests{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.interests li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.interests b{display:block;font:600 16px/1.35 "Source Sans 3",system-ui,sans-serif;color:var(--navy)}
+.interests span{font-size:15.5px;color:var(--mute)}
 .news{list-style:none;margin:0;padding:0}
-.news li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--rule);font-size:16px}
-.news time{font:600 13.5px/1.6 Inter,system-ui,sans-serif;color:var(--blue);white-space:nowrap}
-.panel{background:var(--panel);padding:22px 24px;border-radius:4px}
-/* publications */
-.pubs{list-style:none;margin:0 0 34px;padding:0;counter-reset:p}
-.pubs li{padding:14px 0 14px 2.4em;border-top:1px solid var(--rule);position:relative;max-width:82ch}
-.pubs li::before{counter-increment:p;content:counter(p);position:absolute;left:0;top:15px;font:600 13.5px Inter,system-ui,sans-serif;color:var(--mute)}
-.pubs .t{font-weight:500}
-.pubs em{font-style:italic}
-.doi{font:500 13.5px Inter,system-ui,sans-serif;margin-left:4px;white-space:nowrap}
-.status{font:600 12.5px/1 Inter,system-ui,sans-serif;color:var(--blue);border:1px solid currentColor;border-radius:3px;padding:3px 6px;margin-left:6px;white-space:nowrap;vertical-align:2px}
-.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.filter button{font:500 14px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:22px;cursor:pointer}
-.filter button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
-/* projects */
-.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
-.proj article{border-top:2px solid var(--ink);padding:16px 0 26px}
-.proj .kind{font:600 13px Inter,system-ui,sans-serif;color:var(--blue);margin-bottom:6px}
-.proj p{font-size:16px}
+.news li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:16px}
+.news time{font:600 14.5px/1.7 "Source Sans 3",system-ui,sans-serif;color:var(--navy);white-space:nowrap}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:13px 0 13px 0;border-bottom:1px solid var(--rule);font-size:16.5px;line-height:1.55}
+.pubs .t{font-weight:600;color:var(--ink)}
+.pubs .yr{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);display:block;margin-bottom:2px}
+.doi{font:500 14.5px "Source Sans 3",system-ui,sans-serif;white-space:nowrap}
+.more{font:600 15.5px "Source Sans 3",system-ui,sans-serif;display:inline-block;margin-top:14px}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.filter button{font:500 15px "Source Sans 3",system-ui,sans-serif;min-height:42px;padding:0 16px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:3px;cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--side);border-color:var(--side);color:#fff}
+.proj article{padding:18px 0;border-bottom:1px solid var(--rule)}
+.proj .kind{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 4px}
+.proj h4{margin-top:0}
+.proj p{font-size:16.5px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.tags li{font:500 13px Inter,system-ui,sans-serif;background:var(--panel);padding:4px 9px;border-radius:3px}
-/* cv */
-.cv{display:grid;grid-template-columns:11em minmax(0,1fr);gap:0 28px}
-.cv dt{font:600 14px/1.6 Inter,system-ui,sans-serif;color:var(--mute);padding:12px 0;border-top:1px solid var(--rule);white-space:nowrap}
-.cv dd{margin:0;padding:12px 0;border-top:1px solid var(--rule);font-size:16.5px}
-.cvh{margin:34px 0 4px;font-size:24px}
-.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.contact div{border-top:2px solid var(--ink);padding-top:14px}
-.contact p{font-size:16px;overflow-wrap:anywhere}
-.copy{font:500 14px Inter,system-ui,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--blue);color:var(--blue);background:transparent;border-radius:4px;cursor:pointer}
-footer{background:var(--mast);color:#e4e6ff;font:14px/1.6 Inter,system-ui,sans-serif}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
-footer a{color:#fff}
-@media(max-width:820px){.two,.proj{grid-template-columns:minmax(0,1fr)}.contact{grid-template-columns:minmax(0,1fr)}}
+.tags li{font:500 13.5px "Source Sans 3",system-ui,sans-serif;background:var(--panel);border:1px solid var(--rule);padding:3px 9px;border-radius:2px}
+.cv{display:grid;grid-template-columns:10.5em minmax(0,1fr);gap:0 24px;margin:0}
+.cv dt{font:600 15px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--mute);padding:11px 0;border-bottom:1px solid var(--rule);white-space:nowrap}
+.cv dd{margin:0;padding:11px 0;border-bottom:1px solid var(--rule);font-size:16.5px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:20px 22px}
+.panel ul{margin:0;padding-left:18px;font-size:16px}
+/* annotated draft */
+.draft{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);border:1px solid var(--rule);border-radius:3px;margin:6px 0 8px}
+.sheet{padding:20px 22px;border-right:1px solid var(--rule);font-size:17.5px;line-height:1.9}
+.sheet .lab{font:600 13.5px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 6px}
+mark{color:inherit;padding:2px 3px;border-radius:2px}
+mark.ai{background:var(--ai)}mark.peer{background:var(--peer)}mark.tch{background:var(--tch)}
+mark sup{font:600 11.5px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-left:2px}
+.notes{list-style:none;margin:0;padding:16px;display:grid;gap:10px;align-content:center;font:14.5px/1.5 "Source Sans 3",system-ui,sans-serif}
+.notes li{padding:10px 12px;border-radius:3px}
+.notes b{display:block;font-weight:600}
+.n-ai{background:var(--ai)}.n-peer{background:var(--peer)}.n-tch{background:var(--tch)}
+.cap{font:14.5px/1.5 "Source Sans 3",system-ui,sans-serif;color:var(--mute);max-width:none}
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.contact div{padding:14px 0;border-bottom:1px solid var(--rule)}
+.contact .lab{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 4px}
+.contact p{margin:0;overflow-wrap:anywhere}
+.copy{font:500 15px "Source Sans 3",system-ui,sans-serif;min-height:40px;padding:0 14px;margin-top:10px;border:1px solid var(--link);color:var(--link);background:transparent;border-radius:3px;cursor:pointer}
+footer.page-foot{margin-top:60px;padding-top:18px;border-top:1px solid var(--rule);font:14px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--mute)}
+@media(max-width:900px){
+.shell{grid-template-columns:minmax(0,1fr)}
+aside.side{position:static;height:auto;padding:26px max(5vw,16px) 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 20px;align-items:center}
+.portrait{width:96px;height:96px}
+.who h1{margin-top:0;font-size:24px}
+.contact-mini{grid-column:1/-1;margin-top:18px;padding-top:12px;display:flex;flex-wrap:wrap;gap:4px 18px}
+nav.main{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;margin-top:10px;padding-top:4px}
+nav.main a{margin:0;padding:8px 10px;border-left:0;border-bottom:3px solid transparent}
+nav.main a[aria-current=page]{border-bottom-color:#fff;background:transparent}
+.side-foot{display:none}
+main{padding-top:36px}}
 @media(max-width:600px){
+.interests,.contact{grid-template-columns:minmax(0,1fr)}
 .draft{grid-template-columns:minmax(0,1fr)}
-.sheet{border-right:0;padding-right:0;border-bottom:1px solid var(--rule)}
-.notes{padding-left:0}
-.themes{grid-template-columns:minmax(0,1fr)}
+.sheet{border-right:0;border-bottom:1px solid var(--rule)}
 .cv{grid-template-columns:minmax(0,1fr)}
-.cv dt{padding-bottom:0}.cv dd{border-top:0;padding-top:2px}
-nav a{padding:12px 9px}
-.intro{grid-template-columns:minmax(0,1fr)}.portrait{width:132px}}
-@media(prefers-reduced-motion:no-preference){.view.on{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+.cv dt{border-bottom:0;padding-bottom:0}.cv dd{padding-top:2px}
+.news li{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(prefers-reduced-motion:no-preference){.view.on{animation:in .3s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
 </style>
 </head>
 <body>
+<div class="shell">
 
-<header class="mast">
-<div class="wrap" style="padding-inline:max(5vw,16px);max-width:calc(1180px + 10vw)">
-<a class="brand" href="#home">Dr. Harun Çiftci<span>School of Foreign Languages · Isparta University of Applied Sciences</span></a>
-<nav aria-label="Main">
+<aside class="side">
+<a href="#home"><img class="portrait" src="harun-ciftci.jpg" width="480" height="480" alt="Portrait of Dr. Harun Çiftci"></a>
+<div class="who">
+<h1>Dr. Harun Çiftci</h1>
+<p>Lecturer in English Language Teaching<br>School of Foreign Languages<br>Isparta University of Applied Sciences</p>
+</div>
+<div class="contact-mini">
+<span>harunciftci@isparta.edu.tr</span>
+<a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://orcid.org/0000-0003-1444-641X">ORCID</a>
+<a href="https://dergipark.org.tr/en/pub/@harunciftci78">DergiPark</a>
+</div>
+<nav class="main" aria-label="Main">
 <a href="#home">Home</a>
 <a href="#research">Research</a>
 <a href="#publications">Publications</a>
@@ -144,26 +156,49 @@ nav a{padding:12px 9px}
 <a href="#cv">CV</a>
 <a href="#contact">Contact</a>
 </nav>
-</div>
-</header>
+<div class="side-foot">Isparta, Türkiye</div>
+</aside>
 
 <main>
+<div class="col">
 
 <!-- HOME -->
-<section class="view" id="v-home" data-view="home">
-<div class="band"><div class="wrap">
-<div class="intro">
-<img class="portrait" src="harun-ciftci.jpg" width="480" height="480" alt="Portrait of Dr. Harun Çiftci">
-<div>
-<p class="label">Dr. Harun Çiftci</p>
-<h1>Feedback, agency, and the writing learner in the age of generative AI</h1>
-<p class="lede">I am a lecturer in English Language Teaching at the School of Foreign Languages, Isparta University of Applied Sciences, Türkiye. My research examines how AI-generated, peer, and teacher feedback shape the development of EFL writers.</p>
-</div>
-</div>
+<section class="view" data-view="home">
+<h2 class="page">About</h2>
+<p class="sub">Applied linguistics · second language writing · AI-mediated feedback</p>
+<p class="lead">I am a lecturer in English Language Teaching at the School of Foreign Languages, Isparta University of Applied Sciences, Türkiye. My research examines how AI-generated, peer, and teacher feedback shape the development of EFL writers.</p>
+<p>I work at the intersection of second language writing, feedback research, and language assessment. Before joining the university, I taught English in state secondary schools in Mersin, Çorum, and Burdur for nearly two decades (2001–2020), an experience that continues to anchor my research in classroom realities.</p>
+<p>My recent studies compare AI-generated and human feedback in EFL writing classes, investigate how learners challenge the epistemic authority of chatbots during argumentative writing, and trace the metacognitive processes through which writers take up, resist, or reshape feedback. Across this work, I treat the ethical dimensions of AI use, including fairness, bias, and authorship, as integral to pedagogy rather than as an afterthought.</p>
 
+<h3 class="sec">Research interests</h3>
+<ul class="interests">
+<li><b>AI-mediated feedback</b><span>ChatGPT, peer, and teacher feedback on writing outcomes and perceptions</span></li>
+<li><b>Epistemic stance</b><span>How EFL learners question and negotiate with AI during argumentation</span></li>
+<li><b>Metacognitive writing</b><span>Writer agency, reflective engagement, and feedback uptake</span></li>
+<li><b>Critical AI literacy</b><span>Ethics, fairness, and integrity in AI-supported instruction</span></li>
+</ul>
+
+<h3 class="sec">Selected publications</h3>
+<ol class="pubs" id="selpubs"></ol>
+<a class="more" href="#publications">All publications</a>
+
+<h3 class="sec">News</h3>
+<ul class="news">
+<li><time>2026</time><span>New article in the <em>Journal of Educational Computing Research</em>, 65(1), comparing ChatGPT-generated and peer-delivered formative feedback in EFL writing classes.</span></li>
+<li><time>2026</time><span>New article in <em>Language Teaching Research</em>: a within-subjects study of AI-generated and teacher-delivered feedback.</span></li>
+<li><time>2026</time><span>Book chapter on ethical and privacy concerns in AI-mediated education (IGI Global).</span></li>
+<li><time>2026</time><span>Full paper for ICSSIET 2026: a PRISMA systematic review of AI feedback research on EFL writing in Türkiye.</span></li>
+<li><time>2025</time><span>Article on EFL learners' awareness and use of AI tools in writing classes, <em>Focus on ELT Journal</em>, 7(2).</span></li>
+</ul>
+</section>
+
+<!-- RESEARCH -->
+<section class="view" data-view="research">
+<h2 class="page">Research</h2>
+<p class="sub">How generative AI reshapes feedback, authority, and agency in EFL writing classrooms.</p>
 <figure class="draft" style="margin-inline:0" aria-label="A learner paragraph annotated by three feedback sources">
 <div class="sheet">
-<p class="label">Learner draft, argumentative paragraph</p>
+<p class="lab">Learner draft, argumentative paragraph</p>
 Many people believe that social media <mark class="ai">make<sup>1</sup></mark> young people more lonely. However, I think <mark class="peer">this<sup>2</sup></mark> is not always true. <mark class="tch">Because online platforms help students to find friends who share same interests.<sup>3</sup></mark> For example, my classmates use group chats to study together before exams, and they feel more connected to each other.
 </div>
 <ol class="notes">
@@ -173,186 +208,115 @@ Many people believe that social media <mark class="ai">make<sup>1</sup></mark> y
 </ol>
 </figure>
 <p class="cap">Illustrative example. Which of these comments a learner takes up, questions, or ignores, and why, is the central question of my current work.</p>
-</div></div>
 
-<div class="band" style="padding-top:0"><div class="wrap two">
-<div>
-<h2>About</h2>
-<p>I work within applied linguistics, at the intersection of second language writing, feedback research, and language assessment. Before joining the university, I taught English in state secondary schools in Mersin, Çorum, and Burdur for nearly two decades (2001–2020), an experience that continues to anchor my research in classroom realities.</p>
-<p>My recent studies compare AI-generated and human feedback in EFL writing classes, investigate how learners challenge the epistemic authority of chatbots during argumentative writing, and trace the metacognitive processes through which writers take up, resist, or reshape feedback. Across this work, I treat the ethical dimensions of AI use, including fairness, bias, and authorship, as integral to pedagogy rather than as an afterthought.</p>
-<div class="themes">
-<div><h3>AI-mediated feedback</h3><p>Comparing ChatGPT, peer, and teacher feedback on rubric-based and qualitative outcomes.</p></div>
-<div><h3>Epistemic stance</h3><p>How EFL learners question, test, and negotiate with AI during argumentation.</p></div>
-<div><h3>Metacognitive writing</h3><p>Writer agency, reflective engagement, and feedback uptake.</p></div>
-<div><h3>Critical AI literacy</h3><p>Ethics, fairness, and integrity in AI-supported writing instruction.</p></div>
-</div>
-</div>
-<aside>
-<h2>News</h2>
-<ul class="news">
-<li><time>2026</time><span>New article: “Complementary tools or competitors? ChatGPT-generated and peer-delivered formative feedback in EFL writing classes,” <em>Journal of Educational Computing Research</em>, 65(1).</span></li>
-<li><time>2026</time><span>New article: “From baseline to blended feedback,” a within-subjects study of AI-generated and teacher-delivered feedback, <em>Language Teaching Research</em>.</span></li>
-<li><time>2026</time><span>Book chapter on ethical and privacy concerns in AI-mediated education, in <em>Redefining the Roles of Educators and Students in the AI Era</em>.</span></li>
-<li><time>2026</time><span>Full paper for ICSSIET 2026: a PRISMA systematic review of AI feedback research on EFL writing in Türkiye.</span></li>
-<li><time>2025</time><span>“Navigating ethics: EFL learners’ awareness and use of AI tools in writing classes,” <em>Focus on ELT Journal</em>, 7(2).</span></li>
-</ul>
-</aside>
-</div></div>
-</section>
-
-<!-- RESEARCH -->
-<section class="view" id="v-research" data-view="research">
-<div class="band"><div class="wrap">
-<h1>Research</h1>
-<p class="lede">A program of research on how generative AI reshapes feedback, authority, and agency in EFL writing classrooms, grounded in second language acquisition and assessment.</p>
-</div></div>
-<div class="band" style="padding-top:0"><div class="wrap two">
-<div>
-<h2>Research agenda</h2>
-<h3>1. Feedback sources and feedback uptake</h3>
+<h3 class="sec">Research agenda</h3>
+<h4>Feedback sources and feedback uptake</h4>
 <p>Generative AI has added a third voice to the long-standing dialogue between teacher and peer feedback. My within-subject studies examine how learners respond to each source, measuring revision quality with analytic rubrics and tracing learner perceptions through qualitative data. The aim is not to declare a winner but to model how blended feedback ecologies can be designed.</p>
-<h3>2. Epistemic stance in learner–AI dialogue</h3>
+<h4>Epistemic stance in learner–AI dialogue</h4>
 <p>When learners argue with ChatGPT, they position themselves toward its claims: they accept, hedge, probe, or construct hypothetical scenarios to unsettle its apparent neutrality. Drawing on epistemic stance theory, argumentative knowledge construction, and critical AI literacy, this strand develops instruments for capturing those moves and links them to argumentative writing quality.</p>
-<h3>3. Metacognition and writer agency</h3>
+<h4>Metacognition and writer agency</h4>
 <p>AI tools can either support or short-circuit the reflective work that writing requires. This strand investigates how AI-mediated tasks can be designed to strengthen planning, monitoring, and evaluation, so that learners remain the authors of their texts.</p>
-<h3>4. Ethics, fairness, and integrity</h3>
+<h4>Ethics, fairness, and integrity</h4>
 <p>Questions of bias, fairness, and authorship run through each strand. I examine how teachers and learners negotiate responsible AI use and what this means for writing assessment.</p>
-</div>
-<aside class="panel">
-<p class="label">Research instruments in development</p>
-<ul class="sans" style="font-size:15px;padding-left:18px;margin:0 0 18px">
+
+<h3 class="sec">Instruments in development</h3>
+<div class="panel"><ul class="sans">
 <li><b>AESCT</b>: AI Epistemic Stance Challenging Taxonomy</li>
 <li><b>AKAAS</b>: AI Knowledge Authority Attitude Scale</li>
 <li><b>AWAR</b>: Argumentative Writing Analytic Rubric</li>
 <li>Stimulated-recall interview protocol</li>
-</ul>
-<p class="label">Earlier work</p>
-<p style="font-size:16px">Grammar teaching and communicative language teaching, L1 use and code-switching, personality and bilingualism, and the selection, mentoring, and induction of prospective EFL teachers in Türkiye.</p>
-<p class="label">Methods</p>
-<p style="font-size:16px;margin:0">Within-subject and mixed-methods designs, analytic rubric scoring, stimulated recall, scale development, and PRISMA systematic reviews.</p>
-</aside>
-</div></div>
+</ul></div>
+
+<h3 class="sec">Methods and earlier work</h3>
+<p>Within-subject and mixed-methods designs, analytic rubric scoring, stimulated recall, scale development, and PRISMA systematic reviews. Earlier work addressed grammar teaching and communicative language teaching, L1 use and code-switching, personality and bilingualism, and the selection, mentoring, and induction of prospective EFL teachers in Türkiye.</p>
 </section>
 
 <!-- PUBLICATIONS -->
-<section class="view" id="v-publications" data-view="publications">
-<div class="band"><div class="wrap">
-<h1>Publications</h1>
-<p class="lede">Articles, chapters, and proceedings. For citation metrics, see <a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Google Scholar</a>; also on <a href="https://orcid.org/0000-0003-1444-641X">ORCID</a> and <a href="https://dergipark.org.tr/en/pub/@harunciftci78">DergiPark</a>.</p>
-</div></div>
-<div class="band" style="padding-top:0"><div class="wrap">
+<section class="view" data-view="publications">
+<h2 class="page">Publications</h2>
+<p class="sub">Articles, chapters, and proceedings. Citation metrics are available on <a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Google Scholar</a>.</p>
 <div class="filter" role="group" aria-label="Filter publications">
 <button type="button" data-f="all" aria-pressed="true">All</button>
 <button type="button" data-f="ai">AI and writing</button>
 <button type="button" data-f="other">Other topics</button>
 </div>
 <div id="pubs"></div>
-</div></div>
 </section>
 
 <!-- PROJECTS -->
-<section class="view" id="v-projects" data-view="projects">
-<div class="band"><div class="wrap">
-<h1>Projects</h1>
-<p class="lede">Current books, studies, and proposals.</p>
-</div></div>
-<div class="band" style="padding-top:0"><div class="wrap proj" id="proj"></div></div>
+<section class="view" data-view="projects">
+<h2 class="page">Projects</h2>
+<p class="sub">Current books, studies, and proposals.</p>
+<div class="proj" id="proj"></div>
 </section>
 
 <!-- TEACHING -->
-<section class="view" id="v-teaching" data-view="teaching">
-<div class="band"><div class="wrap">
-<h1>Teaching</h1>
-<p class="lede">Nearly two decades in state secondary schools and, since 2020, university teaching in EFL and teacher education.</p>
-</div></div>
-<div class="band" style="padding-top:0"><div class="wrap two">
-<div>
-<h2>Teaching philosophy</h2>
+<section class="view" data-view="teaching">
+<h2 class="page">Teaching</h2>
+<p class="sub">Nearly two decades in state secondary schools and, since 2020, university teaching in EFL and teacher education.</p>
+<h3 class="sec">Teaching philosophy</h3>
 <p>I see writing as a process of decision-making, and feedback as the material from which those decisions are built. In my classes, learners work with several sources of feedback, including AI tools, peers, and the teacher, and are asked to justify what they accept and what they reject. This keeps the learner in the position of author and turns AI from an answer machine into an object of critical inquiry.</p>
 <p>Assessment, in this view, is part of learning. I use transparent analytic rubrics, digital assessment platforms such as exam.net, and reflective tasks that make learners' revision choices visible to them.</p>
 <p>My years in secondary schools taught me that methods succeed only when they fit real classrooms. I bring that perspective to teacher education, where I work with pre-service EFL teachers on the transition from training to professional practice.</p>
-</div>
-<aside>
-<h2>Courses</h2>
-<ul class="news">
-<li><time>EFL</time><span>English language courses, School of Foreign Languages, Isparta University of Applied Sciences</span></li>
-<li><time>Writing</time><span>Academic writing in English</span></li>
-<li><time>ELT</time><span>Pre-service EFL teacher education and teacher induction</span></li>
-</ul>
-<h2 style="margin-top:30px">Earlier teaching</h2>
-<ul class="news">
-<li><time>2001–20</time><span>Teacher of English, state secondary schools in Anamur (Mersin), Çorum, and Burdur</span></li>
-</ul>
-</aside>
-</div></div>
+<h3 class="sec">Courses</h3>
+<dl class="cv">
+<dt>EFL</dt><dd>English language courses, School of Foreign Languages, Isparta University of Applied Sciences</dd>
+<dt>Writing</dt><dd>Academic writing in English</dd>
+<dt>ELT</dt><dd>Pre-service EFL teacher education and teacher induction</dd>
+<dt>2001–2020</dt><dd>Teacher of English, state secondary schools in Anamur (Mersin), Çorum, and Burdur</dd>
+</dl>
 </section>
 
 <!-- CV -->
-<section class="view" id="v-cv" data-view="cv">
-<div class="band"><div class="wrap">
-<h1>Curriculum vitae</h1>
-<p class="lede">A summary. A full CV is available on request.</p>
-<h2 class="cvh">Education</h2>
+<section class="view" data-view="cv">
+<h2 class="page">Curriculum vitae</h2>
+<p class="sub">A summary. A full CV is available on request.</p>
+<h3 class="sec">Education</h3>
 <dl class="cv">
 <dt>PhD</dt><dd>English Language Teaching, Muğla Sıtkı Koçman University</dd>
 <dt>MA</dt><dd>English Language Teaching, Burdur Mehmet Akif Ersoy University</dd>
 <dt>BA</dt><dd>English Language Teaching, Hatay Mustafa Kemal University</dd>
 </dl>
-<h2 class="cvh">Appointments</h2>
+<h3 class="sec">Appointments</h3>
 <dl class="cv">
 <dt>2020–present</dt><dd>Lecturer (Öğretim Görevlisi), School of Foreign Languages, Isparta University of Applied Sciences</dd>
 <dt>2001–2020</dt><dd>Teacher of English, Ministry of National Education state secondary schools (Mersin/Anamur, Çorum, Burdur)</dd>
 </dl>
-<h2 class="cvh">Research interests</h2>
+<h3 class="sec">Research interests</h3>
 <dl class="cv">
 <dt>Areas</dt><dd>Second language writing; AI-mediated feedback; AI ethics; computer-assisted language learning (CALL); second language acquisition; language assessment; critical AI literacy; EFL teacher education</dd>
 </dl>
-<h2 class="cvh">Service</h2>
+<h3 class="sec">Service</h3>
 <dl class="cv">
 <dt>Peer review</dt><dd><em>International Journal of English for Specific Purposes</em>; <em>Journal of Education, Theory and Practical Research</em></dd>
 </dl>
-<h2 class="cvh">Languages</h2>
+<h3 class="sec">Languages</h3>
 <dl class="cv">
 <dt>Languages</dt><dd>Turkish, English, Adyghe, French</dd>
 </dl>
-<h2 class="cvh">Other publications</h2>
+<h3 class="sec">Other publications</h3>
 <dl class="cv">
 <dt>2023</dt><dd><em>İngilizce ÖABT tamamı (İngilizce ve Türkçe) çözümlü soru bankası</em> [Complete English subject-matter teacher exam question bank with solutions]. Efe Akademi Yayınları.</dd>
 </dl>
-</div></div>
 </section>
 
 <!-- CONTACT -->
-<section class="view" id="v-contact" data-view="contact">
-<div class="band"><div class="wrap">
-<div class="intro" style="grid-template-columns:110px minmax(0,1fr)"><img class="portrait" src="harun-ciftci.jpg" width="480" height="480" alt="" style="width:110px"><h1>Contact</h1></div>
-<p class="lede">I welcome correspondence about research collaboration, AI and EFL writing, and teacher education.</p>
-<div class="contact" style="margin-top:28px">
-<div>
-<p class="label">Email</p>
-<p><a href="mailto:harunciftci@isparta.edu.tr">harunciftci@isparta.edu.tr</a></p>
-<button class="copy" type="button" id="copyMail">Copy address</button>
+<section class="view" data-view="contact">
+<h2 class="page">Contact</h2>
+<p class="sub">I welcome correspondence about research collaboration, AI and EFL writing, and teacher education.</p>
+<div class="contact">
+<div><p class="lab">Email</p><p><a href="mailto:harunciftci@isparta.edu.tr">harunciftci@isparta.edu.tr</a></p><button class="copy" type="button" id="copyMail">Copy address</button></div>
+<div><p class="lab">Address</p><p>School of Foreign Languages<br>Isparta University of Applied Sciences<br>Isparta, Türkiye</p></div>
+<div><p class="lab">Google Scholar</p><p><a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Profile and citations</a></p></div>
+<div><p class="lab">ORCID</p><p><a href="https://orcid.org/0000-0003-1444-641X">0000-0003-1444-641X</a></p></div>
+<div><p class="lab">DergiPark</p><p><a href="https://dergipark.org.tr/en/pub/@harunciftci78">Author profile</a></p></div>
 </div>
-<div>
-<p class="label">Address</p>
-<p>School of Foreign Languages<br>Isparta University of Applied Sciences<br>Isparta, Türkiye</p>
-</div>
-<div>
-<p class="label">Profiles</p>
-<p><a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Google Scholar</a><br><a href="https://orcid.org/0000-0003-1444-641X">ORCID 0000-0003-1444-641X</a><br><a href="https://dergipark.org.tr/en/pub/@harunciftci78">DergiPark</a></p>
-</div>
-</div>
-</div></div>
 </section>
 
-</main>
-
-<footer class="band">
-<div class="wrap">
-<span>© 2026 Dr. Harun Çiftci · School of Foreign Languages, Isparta University of Applied Sciences</span>
-<span><a href="https://scholar.google.com/citations?user=9HRfQWUAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://orcid.org/0000-0003-1444-641X">ORCID</a> · <a href="https://dergipark.org.tr/en/pub/@harunciftci78">DergiPark</a> · harunciftci@isparta.edu.tr</span>
+<footer class="page-foot">© 2026 Dr. Harun Çiftci · School of Foreign Languages, Isparta University of Applied Sciences</footer>
 </div>
-</footer>
+</main>
+</div>
 
 <script>
 {
@@ -372,6 +336,7 @@ const pubs=[
 {y:2023,f:"other",k:"book",a:"Çiftci, H.",t:"İngilizce ÖABT tamamı (İngilizce ve Türkçe) çözümlü soru bankası",j:"Efe Akademi Yayınları",v:""}
 ];
 const kinds=[["art","Journal articles"],["ch","Book chapters"],["conf","Conference proceedings"],["book","Books"]];
+
 const projects=[
 {k:"Book in progress",t:"Writing with Machines: Rethinking the EFL Classroom in the Age of Generative Intelligence",d:"A conceptual and critical account of what generative AI changes, and what it should not change, in EFL classrooms. Organized in four parts and ten chapters.",g:["Generative AI","Pedagogy","Critical perspective"]},
 {k:"Monograph, planned",t:"AI in the EFL Writing Classroom: Theory, Practice, and Research Perspectives",d:"A research monograph integrating theory, empirical findings, and classroom pedagogy on AI-supported EFL writing.",g:["Theory","Empirical synthesis","Pedagogy"]},
@@ -380,29 +345,30 @@ const projects=[
 {k:"Systematic review",t:"AI feedback and EFL writing in Türkiye",d:"A PRISMA systematic review synthesizing studies of AI-generated feedback on EFL writing conducted in the Turkish context, prepared as a full paper for ICSSIET 2026.",g:["PRISMA","Türkiye","ICSSIET 2026"]},
 {k:"Developing project",t:"AI-mediated metacognitive writing development",d:"Investigates how AI-supported tasks can strengthen writer agency, reflective engagement, and feedback uptake rather than replace them.",g:["Metacognition","Agency","Feedback uptake"]}
 ];
+
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cite=p=>`<span class="yr">${p.y}</span>${esc(p.a)} (${p.y}). <span class="t">${esc(p.t)}</span>. ${p.k==="ch"?"In "+(p.ed?esc(p.ed)+" (Eds.), ":""):""}<em>${esc(p.j)}</em>${p.v&&p.k!=="ch"?`, ${esc(p.v)}`:""}${p.v&&p.k==="ch"?` (${esc(p.v)})`:""}.${p.pub?` ${esc(p.pub)}.`:""}${p.doi?` <a class="doi" href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>`:""}`;
 const pubBox=document.getElementById("pubs");
 const renderPubs=f=>{
   const list=pubs.filter(p=>f==="all"||p.f===f);
   pubBox.innerHTML=kinds.map(([k,name])=>{
     const g=list.filter(p=>p.k===k).sort((a,b)=>b.y-a.y);
-    if(!g.length)return "";
-    return `<h2 class="cvh">${name}</h2><ol class="pubs">`+g.map(p=>`<li>${esc(p.a)} (${p.y}). <span class="t">${esc(p.t)}</span>. ${p.k==="ch"?"In "+(p.ed?esc(p.ed)+" (Eds.), ":""):""}<em>${esc(p.j)}</em>${p.v&&p.k!=="ch"?`, ${esc(p.v)}`:""}${p.v&&p.k==="ch"?` (${esc(p.v)})`:""}.${p.pub?` ${esc(p.pub)}.`:""}${p.doi?` <a class="doi" href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>`:""}</li>`).join("")+`</ol>`;
+    return g.length?`<h3 class="sec">${name}</h3><ol class="pubs">`+g.map(p=>`<li>${cite(p)}</li>`).join("")+`</ol>`:"";
   }).join("");
 };
 renderPubs("all");
+document.getElementById("selpubs").innerHTML=pubs.filter(p=>p.k==="art").sort((a,b)=>b.y-a.y).slice(0,3).map(p=>`<li>${cite(p)}</li>`).join("");
 document.querySelectorAll(".filter button").forEach(b=>b.addEventListener("click",()=>{
   document.querySelectorAll(".filter button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
   renderPubs(b.dataset.f);
 }));
-document.getElementById("proj").innerHTML=projects.map(p=>`<article><p class="kind">${esc(p.k)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><ul class="tags">${p.g.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
+document.getElementById("proj").innerHTML=projects.map(p=>`<article><p class="kind">${esc(p.k)}</p><h4>${esc(p.t)}</h4><p>${esc(p.d)}</p><ul class="tags">${p.g.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`).join("");
 const views=["home","research","publications","projects","teaching","cv","contact"];
 const show=()=>{
   const h=location.hash.slice(1);
   const v=views.includes(h)?h:"home";
   document.querySelectorAll(".view").forEach(s=>s.classList.toggle("on",s.dataset.view===v));
-  document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+v));
-  document.querySelectorAll("nav a[aria-current]").forEach(a=>a.setAttribute("aria-current","page"));
+  document.querySelectorAll("nav.main a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   window.scrollTo(0,0);
 };
 window.addEventListener("hashchange",show);
