@@ -20,7 +20,7 @@
    COLOUR white ground, navy #0b2545 sidebar and headings, grey hairlines, one steel-blue link colour
    TYPE Source Serif 4 for headings and reading, Source Sans 3 for navigation, labels and metadata
    LAYOUT 300px navy sidebar fixed left, content column up to 820px; below 900px the sidebar becomes a top band with a wrapping nav */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#ffffff,#0e131b);
 --ink:light-dark(#1b1f24,#e6e9ee);
 --mute:light-dark(#5a6270,#9ea6b3);
@@ -32,8 +32,6 @@
 --ai:light-dark(#e3e9f5,#22304a);
 --peer:light-dark(#f4ecd9,#3d3420);
 --tch:light-dark(#e1efe6,#1d3528)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
